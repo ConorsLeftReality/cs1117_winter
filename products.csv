@@ -1,0 +1,9 @@
+product_id,name,category,price,stock,reorder_level
+P001,Wireless Mouse,Electronics,19.99,23,5
+P002,USB Keyboard,Electronics,29.99,12,3
+P003,USB Hub,Accessories,14.99,1,5
+P004,Notebook,Office Supplies,3.50,50,10
+P005,Desk Lamp,Furniture,34.99,8,5
+P006,Laptop Stand,Accessories,49.99,3,5
+P007,Pen Set,Office Supplies,5.99,3,10
+P008,Headphones,Electronics,59.99,15,4
